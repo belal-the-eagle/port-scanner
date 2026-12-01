@@ -18,38 +18,37 @@ Make sure you have Python 3 installed on your system. You will also need to inst
 
 1. Clone this repository: 
 
-bash
+```bash
 
 git clone https://github.com/belal-the-eagle/port-scanner.git
 
 cd port-scanner
-
+```
 2. Install the dependencies using the provided requirements file: 
-
-bash
+```bash
 
 pip install -r requirements.txt
-
+```
 ### Usage
 
 You can run the script in two different modes: 
 
 ### 1. Scan a Single Port
 
-bash
-
 python port-scanner.py <target_ip> <target_port>
 
-*Example:* python port-scanner.py 192.168.1.1 80 
-
+*Example:* 
+```bash
+python port-scanner.py 192.168.1.1 80 
+```
 ### 2. Scan a Range of Ports
-
-bash
 
 python port-scanner.py <target_ip> <from_port> <to_port>
 
-*Example:* python port-scanner.py 192.168.1.1 20 80 
-
+*Example:* 
+```bash
+python port-scanner.py 192.168.1.1 20 80 
+```
 ### Disclaimer
 
 This tool is developed for educational and authorized security testing purposes only. Do not use it against targets without prior written consent.
